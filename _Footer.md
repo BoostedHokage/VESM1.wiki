@@ -1,0 +1,1 @@
+_Andri Tækniskólinn, Tölvubraut_
