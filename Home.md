@@ -1,7 +1,17 @@
 # Verkefni 1 - Logo-ið
 
-## Ferlið
-
+## Byrjunarferlið á SVG logo
+ 
 
 Ég tók 2 myndir af google, fór í documents properties og breyti units í mm, breiddin er 65,3, hæðin er 56,7.
 select-aði myndirnar, geri trace bitmap og breyti skráni frá jpeg yfir í vector, breytti örfáum atriðum á merkjunum t.d. eins og hausnum á tölvukallinum, stækkaði boltahringinn betur og blandaði þeim síðan saman, síðan bætti ég við nafninu mínu og nafnið á tækniskólanum.
+
+## Nafnspjaldið 
+
+setti merkið á nafnspjaldið og bætti við símanúmeri ásamt nafninu mínu við
+
+## Arduino kassinn 
+
+Ég hannaði kassann með tabbed boxmastertool extansion og set síðan nafnið mitt á það líka síðan.
+
+  
