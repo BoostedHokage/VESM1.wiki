@@ -16,6 +16,6 @@ setti merkið á nafnspjaldið og bætti við símanúmeri ásamt nafninu mínu 
 
 Ég hannaði kassann með tabbed boxmastertool extansion og set síðan nafnið mitt á það líka síðan.
 
-[[IMG_7374.heic]]
+![Image Alt](https://github.com/BoostedHokage/VESM1/raw/master/Directory-Inside-Repository/IMG_7373.heic)
 
   
