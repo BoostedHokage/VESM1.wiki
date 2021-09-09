@@ -10,7 +10,7 @@ select-aði myndirnar, geri trace bitmap og breyti skráni frá jpeg yfir í vec
 
 setti merkið á nafnspjaldið og bætti við símanúmeri ásamt nafninu mínu við
 
-https://raw.github.com/BoostedHokage/VESM1/master/Directory-Inside-Repository/IMG_7374.heic
+https://raw.github.com/BoostedHokage/VESM1/master/myndir/IMG_7374.heic
 
 ## Arduino kassinn 
 
