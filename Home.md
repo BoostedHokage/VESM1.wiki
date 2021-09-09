@@ -10,12 +10,12 @@ select-aði myndirnar, geri trace bitmap og breyti skráni frá jpeg yfir í vec
 
 setti merkið á nafnspjaldið og bætti við símanúmeri ásamt nafninu mínu við
 
-![text](wiki/Images/IMG_7374.heic)
+[[IMG_7373.heic]]
 
 ## Arduino kassinn 
 
 Ég hannaði kassann með tabbed boxmastertool extansion og set síðan nafnið mitt á það líka síðan.
 
-![text](wiki/Images/IMG_7373.heic)
+[[IMG_7374.heic]]
 
   
